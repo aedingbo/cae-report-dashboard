@@ -1,7 +1,5 @@
 CAE Report Dashboard (Python Visualization)
 
-This project is part of a portfolio demonstrating capabilities for the Senior CAE Integration Software Engineer role at NVIDIA.
-
 ## Goal
 
 The primary goal of this project is to support and enhance CAE workflows by providing a robust reporting and visualization pipeline that operates independently of Omniverse. It demonstrates the ability to build practical, valuable tools for engineers, customers, and ISVs using standard Python libraries, showcasing how NVIDIA's ecosystem can integrate with existing engineering processes.
